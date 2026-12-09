@@ -1,0 +1,5 @@
+# Michael Strus
+# 5th December, 2026
+.env
+.venv/
+__pycache__/
